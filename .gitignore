@@ -38,3 +38,6 @@ anki-export*/
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Local AI assistant instructions (contain personal details; repo is public)
+CLAUDE.md
