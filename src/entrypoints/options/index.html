@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- WXT reads manifest.* meta tags: open the options page in a full tab. -->
+    <meta name="manifest.open_in_tab" content="true" />
+    <title>Hotaru</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 data-i18n="setupTitle"></h1>
+        <p class="muted" data-i18n="setupIntro"></p>
+      </header>
+
+      <section id="step-connect">
+        <h2 data-i18n="setupConnectHeading"></h2>
+        <p data-i18n="setupConnectHelp"></p>
+        <button id="connect" data-i18n="setupConnectButton"></button>
+        <p id="connect-status" role="status"></p>
+        <details>
+          <summary data-i18n="setupAdvanced"></summary>
+          <label>
+            <span data-i18n="setupApiKeyLabel"></span><br />
+            <input id="api-key" type="password" autocomplete="off" />
+          </label>
+        </details>
+      </section>
+
+      <section id="step-decks" hidden>
+        <h2 data-i18n="setupDecksHeading"></h2>
+        <p class="muted" data-i18n="setupDecksHelp"></p>
+        <div id="deck-list" class="choices"></div>
+        <p id="decks-error" class="error" role="alert"></p>
+        <button id="decks-next" data-i18n="setupNext"></button>
+      </section>
+
+      <section id="step-fields" hidden>
+        <h2 data-i18n="setupFieldsHeading"></h2>
+        <p class="muted" data-i18n="setupFieldsHelp"></p>
+        <div id="field-maps"></div>
+        <p id="fields-error" class="error" role="alert"></p>
+        <button id="save" data-i18n="setupSave"></button>
+      </section>
+
+      <section id="step-sync" hidden>
+        <h2 data-i18n="setupSyncHeading"></h2>
+        <progress id="sync-progress"></progress>
+        <p id="sync-status" role="status"></p>
+      </section>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

@@ -2,7 +2,7 @@
 
 A browser extension that lights up Japanese text on any web page according to what you already know, like small fireflies in the text. It works with Anki via [AnkiConnect](https://ankiweb.net/shared/info/2055492159).
 
-> **Status:** early development (roadmap step 1: project skeleton). Nothing useful happens yet.
+> **Status:** early development. Done: project skeleton, Anki sync (setup page, local word store, popup sync status). Next: highlighting.
 
 Planned for v1:
 

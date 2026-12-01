@@ -7,8 +7,106 @@
     "message": "Lights up Japanese text on web pages according to what you know. Works with Anki via AnkiConnect.",
     "description": "Extension description shown in the browser's add-on manager."
   },
-  "popupPlaceholder": {
-    "message": "Setup in progress. Nothing to see yet.",
-    "description": "Temporary popup text during early development."
-  }
+
+  "statusMature": { "message": "Mature" },
+  "statusYoung": { "message": "Young" },
+  "statusLearning": { "message": "Learning" },
+  "statusNew": { "message": "Not studied yet" },
+  "statusSuspended": { "message": "Suspended" },
+  "statusKnownManual": { "message": "Marked as known" },
+  "statusIgnored": { "message": "Ignored" },
+
+  "errUnreachable": {
+    "message": "Can't reach Anki. Make sure Anki is open and the AnkiConnect add-on is installed (in Anki: Tools → Add-ons → Get Add-ons…, code 2055492159), then restart Anki."
+  },
+  "errForbidden": {
+    "message": "AnkiConnect refused the connection. In Anki, open Tools → Add-ons → AnkiConnect → Config, add \"$ORIGIN$\" to webCorsOriginList, then restart Anki.",
+    "placeholders": { "origin": { "content": "$1", "example": "moz-extension://1234" } }
+  },
+  "errPermissionDenied": {
+    "message": "Access was declined in Anki. Click Connect again and choose Yes in Anki's dialog."
+  },
+  "errApiKey": {
+    "message": "AnkiConnect requires an API key. Enter it under Advanced on the setup page."
+  },
+  "errOldVersion": {
+    "message": "Your AnkiConnect version is too old. In Anki: Tools → Add-ons → Check for Updates."
+  },
+  "errAnkiError": {
+    "message": "Anki reported an error: $MESSAGE$",
+    "placeholders": { "message": { "content": "$1" } }
+  },
+  "errBadResponse": {
+    "message": "Something other than AnkiConnect is answering on its port (8765)."
+  },
+  "errNotConfigured": { "message": "Hotaru isn't set up yet." },
+  "errUnknown": {
+    "message": "Unexpected error: $MESSAGE$",
+    "placeholders": { "message": { "content": "$1" } }
+  },
+
+  "popupSetupPrompt": { "message": "Connect Hotaru to your Anki decks to get started." },
+  "popupSetupButton": { "message": "Set up" },
+  "popupSyncNow": { "message": "Sync now" },
+  "popupSettings": { "message": "Settings" },
+  "popupSyncing": { "message": "Syncing…" },
+  "popupSyncingProgress": {
+    "message": "Syncing… $DONE$ / $TOTAL$ cards",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  },
+  "popupLastSync": {
+    "message": "Synced $TIME$",
+    "placeholders": { "time": { "content": "$1", "example": "3 minutes ago" } }
+  },
+  "popupNeverSynced": { "message": "Not synced yet." },
+  "popupUsingSaved": {
+    "message": "Using saved data from $TIME$.",
+    "placeholders": { "time": { "content": "$1", "example": "2 hours ago" } }
+  },
+  "popupWordsHeading": { "message": "Your words" },
+
+  "setupTitle": { "message": "Hotaru setup" },
+  "setupIntro": {
+    "message": "Hotaru reads your vocabulary decks through the AnkiConnect add-on. Your data stays on this computer."
+  },
+  "setupConnectHeading": { "message": "1. Connect to Anki" },
+  "setupConnectHelp": {
+    "message": "Open Anki, then click Connect. If Anki asks whether to allow Hotaru, choose Yes."
+  },
+  "setupConnectButton": { "message": "Connect" },
+  "setupConnecting": { "message": "Connecting…" },
+  "setupConnected": {
+    "message": "Connected to AnkiConnect (API version $VERSION$).",
+    "placeholders": { "version": { "content": "$1" } }
+  },
+  "setupAdvanced": { "message": "Advanced" },
+  "setupApiKeyLabel": { "message": "AnkiConnect API key (only if you set one in its config)" },
+  "setupDecksHeading": { "message": "2. Choose your vocabulary decks" },
+  "setupDecksHelp": {
+    "message": "Pick decks with one card per word. Decks with one card per kanji don't match words on pages well."
+  },
+  "setupDecksNone": { "message": "Select at least one deck." },
+  "setupNext": { "message": "Next" },
+  "setupFieldsHeading": { "message": "3. Choose fields" },
+  "setupFieldsHelp": {
+    "message": "For each note type, choose which field holds the word, its reading and its meaning. The example values come from one of your notes."
+  },
+  "setupFieldWord": { "message": "Word" },
+  "setupFieldReading": { "message": "Reading" },
+  "setupFieldMeaning": { "message": "Meaning" },
+  "setupFieldNone": { "message": "(none)" },
+  "setupFieldSkip": { "message": "(don't use this note type)" },
+  "setupNoteCount": {
+    "message": "$COUNT$ notes",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "setupNoNoteTypes": { "message": "No notes found in the selected decks." },
+  "setupNothingMapped": { "message": "Choose a word field for at least one note type." },
+  "setupSave": { "message": "Save and sync" },
+  "setupSyncHeading": { "message": "4. Sync" },
+  "setupSyncDone": {
+    "message": "Done! $COUNT$ words loaded. You can close this tab.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "setupLoading": { "message": "Loading…" }
 }

@@ -11,9 +11,12 @@ export default defineConfig({
     name: '__MSG_extName__',
     description: '__MSG_extDescription__',
     default_locale: 'en',
-    // Permissions are intentionally empty for now. They get added per roadmap step:
-    // `storage`/`alarms` and http://127.0.0.1:8765/* (AnkiConnect) in step 2.
-    permissions: [],
+    // Keep these minimal; every addition is shown to users at install time.
+    // storage: settings + sync state. alarms: periodic sync. (IndexedDB needs no permission.)
+    permissions: ['storage', 'alarms'],
+    // AnkiConnect on its default port. Page access for highlighting comes from the
+    // content script's `matches`.
+    host_permissions: ['http://127.0.0.1:8765/*', 'http://localhost:8765/*'],
     action: {
       default_title: '__MSG_extName__',
     },

@@ -1,0 +1,124 @@
+/* Shared look for extension pages (popup, options). */
+:root {
+  color-scheme: light dark;
+  --bg: #fdfcf8;
+  --fg: #1d1d1f;
+  --muted: #6b6b70;
+  --border: #d9d6cc;
+  --accent: #b8860b;
+  --accent-fg: #fff;
+  --error: #b3261e;
+  --ok: #2e7d32;
+  --c-mature: #9e9e9e;
+  --c-young: #e0b000;
+  --c-learning: #f08c00;
+  --c-new: #4a90d9;
+  --c-known_manual: #7cb342;
+  --c-suspended: #bdbdbd;
+  --c-ignored: #bdbdbd;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1b19;
+    --fg: #ecebe6;
+    --muted: #a09f9a;
+    --border: #3b3a36;
+    --accent: #e3b341;
+    --accent-fg: #1c1b19;
+    --error: #f2b8b5;
+    --ok: #81c784;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+h1 {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-fg);
+  cursor: pointer;
+}
+
+button.secondary {
+  background: transparent;
+  color: var(--fg);
+  border-color: var(--border);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+select,
+input[type='password'],
+input[type='text'] {
+  font: inherit;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  max-width: 100%;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.error {
+  color: var(--error);
+}
+
+.ok {
+  color: var(--ok);
+}
+
+.dot {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  border-radius: 50%;
+  margin-right: 0.4em;
+}
+
+.dot-mature {
+  background: var(--c-mature);
+}
+.dot-young {
+  background: var(--c-young);
+}
+.dot-learning {
+  background: var(--c-learning);
+}
+.dot-new {
+  background: var(--c-new);
+}
+.dot-known_manual {
+  background: var(--c-known_manual);
+}
+.dot-suspended,
+.dot-ignored {
+  background: var(--c-suspended);
+}
