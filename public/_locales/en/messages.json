@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Hotaru",
+    "description": "Extension name. Do not translate."
+  },
+  "extDescription": {
+    "message": "Lights up Japanese text on web pages according to what you know. Works with Anki via AnkiConnect.",
+    "description": "Extension description shown in the browser's add-on manager."
+  },
+  "popupPlaceholder": {
+    "message": "Setup in progress. Nothing to see yet.",
+    "description": "Temporary popup text during early development."
+  }
+}

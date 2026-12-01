@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# WXT build output and generated files
+.output/
+.wxt/
+web-ext.config.ts
+stats.html
+stats-*.json
+
+# Test output
+coverage/
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment and secrets (API keys must never be committed)
+.env
+.env.*
+!.env.example
+*.key
+secrets.*
+
+# Personal Anki data: exports, snapshots, dumps
+*.apkg
+*.colpkg
+*.anki2
+*.anki21
+snapshots/
+anki-export*/
+*.snapshot.json
+
+# Claude Code local settings
+.claude/settings.local.json
